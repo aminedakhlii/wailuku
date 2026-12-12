@@ -56,6 +56,18 @@
       "languageVersion": "2.19"
     },
     {
+      "name": "csslib",
+      "rootUri": "file:///Users/aminedakhli/.pub-cache/hosted/pub.dev/csslib-1.0.2",
+      "packageUri": "lib/",
+      "languageVersion": "3.1"
+    },
+    {
+      "name": "dartdoc",
+      "rootUri": "file:///Users/aminedakhli/.pub-cache/hosted/pub.dev/dartdoc-8.0.7",
+      "packageUri": "lib/",
+      "languageVersion": "3.2"
+    },
+    {
       "name": "file",
       "rootUri": "file:///Users/aminedakhli/.pub-cache/hosted/pub.dev/file-7.0.0",
       "packageUri": "lib/",
@@ -72,6 +84,12 @@
       "rootUri": "file:///Users/aminedakhli/.pub-cache/hosted/pub.dev/glob-2.1.2",
       "packageUri": "lib/",
       "languageVersion": "2.19"
+    },
+    {
+      "name": "html",
+      "rootUri": "file:///Users/aminedakhli/.pub-cache/hosted/pub.dev/html-0.15.6",
+      "packageUri": "lib/",
+      "languageVersion": "3.2"
     },
     {
       "name": "http_multi_server",
@@ -98,10 +116,22 @@
       "languageVersion": "3.1"
     },
     {
+      "name": "lints",
+      "rootUri": "file:///Users/aminedakhli/.pub-cache/hosted/pub.dev/lints-3.0.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.0"
+    },
+    {
       "name": "logging",
       "rootUri": "file:///Users/aminedakhli/.pub-cache/hosted/pub.dev/logging-1.2.0",
       "packageUri": "lib/",
       "languageVersion": "2.19"
+    },
+    {
+      "name": "markdown",
+      "rootUri": "file:///Users/aminedakhli/.pub-cache/hosted/pub.dev/markdown-7.3.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.2"
     },
     {
       "name": "matcher",
@@ -281,13 +311,13 @@
       "name": "wailuku",
       "rootUri": "../",
       "packageUri": "lib/",
-      "languageVersion": "2.12"
+      "languageVersion": "3.0"
     }
   ],
-  "generated": "2025-04-19T23:22:02.826182Z",
+  "generated": "2025-05-21T22:45:14.995743Z",
   "generator": "pub",
-  "generatorVersion": "3.6.1",
+  "generatorVersion": "3.7.2",
   "flutterRoot": "file:///Users/aminedakhli/Downloads/flutter",
-  "flutterVersion": "3.27.3",
+  "flutterVersion": "3.29.3",
   "pubCache": "file:///Users/aminedakhli/.pub-cache"
 }
