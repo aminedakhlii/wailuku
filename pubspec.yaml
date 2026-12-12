@@ -1,5 +1,5 @@
 name: wailuku
-version: 0.2.1
+version: 0.3.0
 description: A minimalist Dart backend framework inspired by Express.js.
 homepage: https://github.com/aminedakhlii/wailuku
 repository: https://github.com/aminedakhlii/wailuku
@@ -8,11 +8,11 @@ environment:
   sdk: '>=3.0.0 <4.0.0'
 
 dependencies:
-  mime: ^1.0.4
+  mime: ^2.0.0
+  path: ^1.9.0
+  watcher: ^1.1.0
 
 dev_dependencies:
   test: ^1.24.0
   lints: ^3.0.0
-  # watcher: ^1.1.0
   dartdoc: ^8.0.7
-

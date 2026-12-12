@@ -1,0 +1,15 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Docs / local
+doc/.jekyll-cache/
+doc/_site/
